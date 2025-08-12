@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanus Fagito</title>
+    <link rel="stylesheet" href="SanusFagito.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--Comments in HTML-->
+</head>
+<body>
+    <div id="container" class="container">
+        <div id="menu">
+            <div class="brand-logo">
+                <img src="SanusFagito.png" alt="SanusFagito">
+            </div>
+            <div class="menu-item">
+                <a href="#">Address</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+                <a href="#">Wishlist</a>
+                <a href="#">Orders</a>
+                <a href="#">Help</a>
+            </div>
+        </div>
+        <div id="food-container">
+            <div id="header">
+                <div class="add-box">
+                    <i class="fa fa-map-marker your-address"> Address</i>
+                </div>
+                <div class="util">
+                    <i class="fa fa-search"> Search</i>
+                    <i class="fa fa-tags"> Offers</i>
+                    <i class="fa fa-cart-plus" id="cart-plus"> 0 Items</i>
+                </div>
+            </div>
+            <div id="food-items"></div>
+            <script type="module" src="GenerateHTMLForItems.js"></script>
+            <div id="cart-page" class="cart-toggle">
+                <p id="cart-title">Cart Items</p>
+                <p id="m-total-amount">Total Amount : ₹0/-</p>
+                <table>
+                    <thead>
+                        <td>Item</td>
+                        <td>Name</td>
+                        <td>Quantity</td>
+                        <td>Price</td>
+                    </thead>
+                    <tbody id="table-body">
+                        <tr>
+                            <td><img src="/Items/Starter/Starter-PaneerFry.jpeg" alt="Image"></td>
+                            <td>Paneer Fry</td>
+                            <td>
+                                <button class="decrease-item">-</button><span>0</span>
+                                <button class="increase-item">+</button>
+                            </td>
+                            <td>₹29/-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div id="cart">
+            <div class="taste-header">
+                <div class="user">
+                    <i class="fa fa-user-circle"> Account</i>
+                </div>
+            </div>
+            <div id="category-list">
+                <p class="item-menu">Don't Starve for Food</p>
+                <div class="border"></div>
+                <div id="cards-container"></div>
+                <script type="module" src="DataForCards.js"></script>                
+            </div>
+            <div id="checkout" class="cart-toggle">
+                <p id="total-item">Total Items : 1</p>
+                <p id="total-price">Total Amount : ₹29/-</p>
+                <p class="delivery-charges">Delivery Charges : ₹9/-</p>
+                <p class="delivery-charges">Free Delivery above : ₹99/-</p>
+                <button class="cart-btn">Checkout</button>
+                <script type="module" src="SansusFagito.js"></script>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

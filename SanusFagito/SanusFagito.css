@@ -1,0 +1,60 @@
+*{padding: 0;margin: 0;box-sizing: border-box;}
+html{height: 100%;}
+body{height: 100%;}
+.container{display: grid;grid-template-columns: 100px 1fr 250px;height: 100%;overflow: hidden;padding-top: 15px;}
+#menu{background: ghostwhite;}
+.brand-logo{padding: 5px 5px;width: 150;height: 150px;}
+.brand-logo img{margin: 10px;width: 70px;height: 70px;}
+.menu-item a{display: block;text-decoration: none;font-size: 22px;padding: 5px 5px;margin: 5px 0px;color: red;font-weight: 550;}
+.menu-item a:hover{background: lightpink;}
+#food-container{background: ghostwhite;overflow: scroll;overflow-x: hidden;box-sizing: content-box;}
+#header{display: flex;justify-content: space-between;align-items: center;padding-top: 30px;padding-bottom: 10px;position: sticky;top: 0;background: ghostwhite;z-index: 1;}
+::-webkit-scrollbar{display: none;}
+#header .add-address{font-size: 20px;}
+.your-address{border: 1px solid crimson;color: crimson;padding: 5px 5px;border-radius: 10px;width: 95px; overflow: hidden;white-space: nowrap;text-overflow: ellipsis;cursor: pointer;}
+.add-box i{font-size: 20px;}
+.util i, .user i{font-size: 15px;margin: 0 5px;border: 1px solid crimson;padding: 5px 5px;color: crimson;border-radius: 20px;cursor: pointer;}
+.util i:active, .user i:active{color: white;background: crimson;}
+/*.food-items{display: none;}*/
+.food-items{}
+#starter,#vegeterian,#mushroom,#semiVeg,#iceCream{margin-top: 35px;}
+#starter #item-card, #mushroom #item-card, #iceCream #item-card{background: rgb(246, 196, 104);}
+#vegeterian #item-card,#semiVeg #item-card, #cakes #item-card{background: pink;}
+#category-name,.menu-item{margin: 5px;font-size: 30px;color: rgb(0, 255, 170);}
+#item-card{width: 250px;height: 250px;padding: 15px;margin: 5px;display: inline-block;border-radius: 10px;background: lavender;cursor: pointer;transition: 0.5s all ease-in-out;}
+#card-top{display: flex;justify-content: space-between;}
+#rating{padding: 5px;color: yellow;background: black;font-size: 14px;border-radius: 15px;}
+.fa-heart-o{padding: 5px;color: yellow;background: indianred;font-size: 14px;border-radius: 50%;cursor: pointer;}
+.toggle-heart{background: crimson;color: greenyellow;}
+#item-card img{width: 150px;height: 150px;border-radius: 50%;margin: auto;display: block;margin-bottom: 10px;padding: 20px;transition: 0.5s all ease-in-out;}
+#item-card:hover img{transform: scale(1.5);}
+#item-name{margin: 0px 5px;font-weight: bolder;color: darkcyan;font-size: 20px;}
+#item-price{margin: 0px 10px;font-weight: bold;color:rgb(47, 46, 46);font-size: 15px;}
+#cart{background: ghostwhite;padding-right: 20px;overflow-y: scroll;}
+.taste-header{padding-top: 35px;padding-bottom: 5px;position: sticky;top: 0;background: ghostwhite;}
+#cards-container { display: flex; flex-wrap: wrap;}
+.item-menu{margin: 0px;font-size: 25px;margin-top: 30px;color: crimson;background: ghostwhite;}
+.border{width: 100px;height: 5px;margin: 3px 0px;margin-bottom: 25px;border-radius: 5px;background: chartreuse;}
+.list-card { display: flex; align-items: center; padding: 10px; margin: 5px; border: 1px solid red; border-radius: 10px; cursor: pointer; transition: 0.5s all ease-in-out;width: 250px; text-align: left; }
+.list-card:hover { background: pink; }
+.list-card:hover img { transition: 0.5s all ease-in-out; transform: scale(1.5); }
+.list-card img { width: 90px; height: 90px; margin: 25px; border-radius: 50%; }
+.list-name { font-size: 15px; font-weight: bold; text-decoration: none; text-transform:capitalize;color: brown;}
+/*#category-list{display: none;}*/
+#category-list{}
+/*.cart-toggle{display: none;}*/
+.cart-toggle{}
+#cart-page{background: white;margin: 30px 10px;margin-right: 45px;padding: 15px 25px;padding-bottom: 25px;position: relative;}
+#cart-title{font-size: 30px;margin: 0px;color: crimson;}
+#cart-page table{width: 100%;margin-top: 20px;text-align: center;}
+#cart-page table thead td{font-size: 25px;padding-bottom: 10px;}
+#m-total-amount{display: none;}
+#cart-page table tbody td{padding: 10px 0px;font-size: 20px;overflow: scroll;}
+#cart-page table tbody button{outline: none;border: none;font-size: 15px;background: none;background: yellowgreen;color: white;border-radius: 5px;cursor: pointer;margin: 0px 5px;padding:5px 5px;}
+#cart-page table tbody img{width: 90px;height: 90px;border-radius: 50%;}
+#checkout{text-align: center;margin: 30px auto;border-radius: 5px;background: ghostwhite;padding: 10px 20px;}
+#checkout p{margin: 15px 0px;float: left;}
+#total-price,#total-item{font-size: 22px;color: indigo;}
+.cart-btn{outline: none;border: none;background: crimson;color: white;padding: 10px 20px;border-radius: 20px;font-size: 15px;text-transform: uppercase;bottom: 25px;margin: 15px 0px;cursor: pointer;}
+.cart-btn:active{color: crimson;background: none;border: 1px solid crimson;}
+.delivery-charges{font-size: 15px;color: limegreen;}
